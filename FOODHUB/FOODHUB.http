@@ -1,0 +1,6 @@
+@FOODHUB_HostAddress = http://localhost:5028
+
+GET {{FOODHUB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,12 @@
+﻿{
+  "ConnectionStrings": {
+    "FoodHub": "Data Source=foodhub.db"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}

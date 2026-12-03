@@ -1,0 +1,19 @@
+@model Category
+@{
+    ViewData["Title"] = "Create Category";
+}
+
+<h1>Create Category</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly"></div>
+    <label asp-for="Name"></label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name"></span>
+
+    <label asp-for="Description"></label>
+    <textarea asp-for="Description" rows="4"></textarea>
+    <span asp-validation-for="Description"></span>
+
+    <button type="submit">Create</button>
+</form>
+<p><a asp-action="Index">Back to categories</a></p>

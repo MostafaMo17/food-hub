@@ -1,0 +1,27 @@
+@model Category
+@{
+    ViewData["Title"] = "Category Details";
+}
+
+<h1>@Model.Name</h1>
+<p>@Model.Description</p>
+
+<h2>Restaurants</h2>
+@if (Model.Restaurants.Count == 0)
+{
+    <p>No restaurants in this category yet.</p>
+}
+else
+{
+    <ul>
+    @foreach (var restaurant in Model.Restaurants)
+    {
+        <li>@restaurant.Name - @restaurant.Address</li>
+    }
+    </ul>
+}
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Edit</a>
+    <a asp-action="Index">Back to categories</a>
+</p>
